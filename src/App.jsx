@@ -30,7 +30,7 @@ function App() {
         </a>{" "}
         and{" "}
         <a
-          href=""
+          href="https://dictionary-savvy.netlify.app/"
           target="_blank"
           rel="noopener noreferrer"
         >
