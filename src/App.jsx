@@ -1,5 +1,6 @@
 import { useState } from 'react'
 import './App.css'
+import Dictionary from "./Dictionary.jsx"; 
 
 function App() {
   const [count, setCount] = useState(0)
@@ -7,10 +8,13 @@ function App() {
   return (
 
       <div className='App'>
+        <div className='container'>
+
 <h1>Dictionary App</h1>
-          <p>
-            test
-          </p>
+<main>
+<Dictionary />
+
+          </main>
           <footer className="text-center mb-0">
         This project was coded by{" "}
         <a
@@ -37,6 +41,7 @@ function App() {
           hosted on Netlify
         </a>
       </footer>
+      </div>
       </div>
           
         
