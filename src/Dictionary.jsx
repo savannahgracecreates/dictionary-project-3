@@ -6,17 +6,18 @@ import Results from "./Results";
 
 
 export default function Dictionary(){
+    let key = "d39d6443520afb97te34a49a61faf9o3";
     let [keyword, setKeyword]= useState("");
     let [results, setResults]= useState (null);
 
     function handleResponse(response) {
-        setResults(response.data[0]);
+        setResults(response.data);
       }
 
       function search(event) {
         event.preventDefault();
-        // documentation on https://dictionaryapi.dev
-    let apiUrl = `https://api.dictionaryapi.dev/api/v2/entries/en_US/${keyword}`;
+    
+    let apiUrl = `https://api.shecodes.io/dictionary/v1/define?word=${keyword}&key=${key}`;
     axios.get(apiUrl).then(handleResponse);}
 
 function handleKeywordChange (event) {
