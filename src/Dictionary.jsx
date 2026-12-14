@@ -26,10 +26,17 @@ function handleKeywordChange (event) {
 }
     return (
         <div className="Dictionary">
+            <section>
             <form onSubmit={search}>
                 <input type="search" onChange={handleKeywordChange}
                 autoFocus={true}/>
+                 <button type="submit" className="search-button">
+        Search
+      </button>
             </form>
+            <div className="hint"><p>
+                search a word or phrase</p></div>
+            </section>
             <Results results={results}/>
         </div>
     )

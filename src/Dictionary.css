@@ -1,3 +1,37 @@
 .Dictionary {
     background-color: #2E2A3F;
 }
+
+.Dictionary section {
+    background-color: #605980;
+    padding: 30px;
+    border-radius: 16px;
+    text-align: left;
+    margin: 40px;
+}
+
+.Dictionary input {
+width: 85%;
+border-radius: 16px;
+padding: 6px 4px;
+color: #13111e;
+border: 1px solid #ddd;
+}
+.Dictionary .search-button {
+    color:#13111e;
+    font-size: 13px;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #EFD98C;
+    border-radius: 16px;
+padding: 10px 10px;
+margin-left: 15px;
+
+}
+
+.Dictionary .hint {
+    text-align: left;
+    margin-left: 16px;
+    font-style: italic;
+    font-size: small;
+
+}

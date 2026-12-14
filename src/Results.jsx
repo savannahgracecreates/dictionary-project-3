@@ -6,11 +6,15 @@ export default function Results(props) {
   if (props.results) {
     return (
       <div className="Results">
+        <section>
         <h2>{props.results.word}</h2>
        <i>{props.results.phonetic}</i> 
+       </section>
         {props.results.meanings.map(function (meaning, index) {
   return (
-    <Meaning key={index} meanings={meaning} />
+    <section key={index}>
+    <Meaning  meanings={meaning} />
+    </section>
   );
 })}
       </div>
