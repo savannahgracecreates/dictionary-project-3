@@ -1,6 +1,6 @@
 
 import React from "react";
-
+import Synonyms from "./Synonyms.jsx";
 export default function Meaning(props) {
   console.log(props.meanings);
 
@@ -15,6 +15,8 @@ export default function Meaning(props) {
         {props.meanings.definition}
         <br />
         <em>{props.meanings.example}</em>
+        <br />
+        <Synonyms synonyms={props.meanings.synonyms}/>
       </p>
     </div>
   );
