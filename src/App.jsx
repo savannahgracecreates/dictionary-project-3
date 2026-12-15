@@ -2,6 +2,7 @@ import { useState } from 'react'
 import './App.css'
 import Dictionary from "./Dictionary.jsx"; 
 
+
 function App() {
   const [count, setCount] = useState(0)
 
@@ -10,9 +11,9 @@ function App() {
       <div className='App'>
         <div className='container'>
 
-<h1>Dictionary App</h1>
+<h1>Dictionary</h1>
 <main>
-<Dictionary />
+<Dictionary defaultKeyword="Brouhaha"/>
 
           </main>
           <footer className="text-center mb-0">

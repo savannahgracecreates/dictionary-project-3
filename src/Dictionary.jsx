@@ -5,29 +5,42 @@ import "./Dictionary.css";
 import Results from "./Results";
 
 
-export default function Dictionary(){
+export default function Dictionary(props){
     let key = "d39d6443520afb97te34a49a61faf9o3";
-    let [keyword, setKeyword]= useState("");
+    let [keyword, setKeyword]= useState(props.defaultKeyword);
     let [results, setResults]= useState (null);
+    let [loaded, setLoaded]= useState(false);
 
     function handleResponse(response) {
         setResults(response.data);
       }
 
-      function search(event) {
+      function search() {
+        let apiUrl = `https://api.shecodes.io/dictionary/v1/define?word=${keyword}&key=${key}`;
+        axios.get(apiUrl).then(handleResponse);}
+      
+
+      function handleSubmit(event) {
         event.preventDefault();
+        search();
     
-    let apiUrl = `https://api.shecodes.io/dictionary/v1/define?word=${keyword}&key=${key}`;
-    axios.get(apiUrl).then(handleResponse);}
+      }
 
 function handleKeywordChange (event) {
     setKeyword(event.target.value);
-
 }
+
+function load() {
+setLoaded(true);
+search();
+}
+
+
+if (loaded){
     return (
         <div className="Dictionary">
             <section>
-            <form onSubmit={search}>
+            <form onSubmit={handleSubmit}>
                 <input type="search" onChange={handleKeywordChange}
                 autoFocus={true}/>
                  <button type="submit" className="search-button">
@@ -35,9 +48,12 @@ function handleKeywordChange (event) {
       </button>
             </form>
             <div className="hint"><p>
-                search a word or phrase</p></div>
+                search an English word, such as: kerfuffle, exuberant, bamboozle, shenanigans... </p></div>
             </section>
             <Results results={results}/>
         </div>
     )
 }
+    else {
+       load();
+}}
