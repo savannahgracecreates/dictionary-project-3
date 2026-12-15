@@ -13,7 +13,7 @@ function App() {
 
 <h1>Dictionary</h1>
 <main>
-<Dictionary defaultKeyword="Brouhaha"/>
+<Dictionary defaultKeyword="brouhaha"/>
 
           </main>
           <footer className="text-center mb-0">
