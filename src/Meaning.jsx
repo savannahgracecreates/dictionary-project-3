@@ -15,7 +15,8 @@ export default function Meaning(props) {
       <p>
         <div className="definition">{props.meanings.definition}</div>
         <br />
-        <em>{props.meanings.example}</em>
+        <div className="example"><em>{props.meanings.example}</em>
+            </div>
         <br />
         <Synonyms synonyms={props.meanings.synonyms}/>
       </p>
