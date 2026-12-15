@@ -42,7 +42,8 @@ if (loaded){
             <section>
             <form onSubmit={handleSubmit}>
                 <input type="search" onChange={handleKeywordChange}
-                autoFocus={true}/>
+                autoFocus={true}
+                defaultValue={props.defaultKeyword}/>
                  <button type="submit" className="search-button">
         Search
       </button>
