@@ -1,5 +1,6 @@
 
 import React from "react";
+import "./Meaning.css";
 import Synonyms from "./Synonyms.jsx";
 export default function Meaning(props) {
   console.log(props.meanings);
@@ -12,7 +13,7 @@ export default function Meaning(props) {
     <div className="Meaning">
       <h3>{props.meanings.partOfSpeech}</h3>
       <p>
-        {props.meanings.definition}
+        <div className="definition">{props.meanings.definition}</div>
         <br />
         <em>{props.meanings.example}</em>
         <br />
