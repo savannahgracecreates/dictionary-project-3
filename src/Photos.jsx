@@ -10,7 +10,10 @@ if (props.photos) {
 {props.photos.map(function(photo, index){
 return (
     <div className="col-4" key={index}>
-<img src={photo.src.landscape}  className="img-fluid"/>
+        <a href={photo.src.landscape} target="_blank" rel="noreferrer">
+        <img src={photo.src.landscape} className="img-fluid"/>
+        </a>
+
 </div>);
 })}
 
