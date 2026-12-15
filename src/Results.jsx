@@ -8,9 +8,9 @@ export default function Results(props) {
       <div className="Results">
         <section>
         <h2>{props.results.word}</h2>
-       <i>{props.results.phonetic}</i> 
+       <i className="phoneticText">{props.results.phonetic}</i> 
        </section>
-        {props.results.meanings.map (function (meaning, index) {
+        {props.results.meanings.map(function (meaning, index) {
   return (
     <section key={index}>
     <Meaning  meanings={meaning} />
